@@ -1,0 +1,13 @@
+Seat No,Seat Type,Booked,Passenger,Fare
+1A,window,True,Ravi,12000
+1B,middle,True,Neha,3000
+1C,aisle,True,Sneha,7000
+1D,window,True,Aman,3000
+2A,window,False,,0
+2B,middle,False,,0
+2C,aisle,False,,0
+2D,window,False,,0
+3A,window,False,,0
+3B,middle,False,,0
+3C,aisle,False,,0
+3D,window,False,,0
